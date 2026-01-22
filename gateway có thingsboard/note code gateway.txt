@@ -1,0 +1,14 @@
+- task lora mẫu từ dòng 238
+
+- cái simulation từ dòng 428 đến 524 chỉ để t test thôi đừng quan tâm :)
+
+- t để cái biến toàn cục để giao tiếp dữ liệu lấy từ task lora sang task tb của t ở dạng
+struct LoRaNodeData. 
+t tạo hai biến toàn cục là node1Data và note2Data như dòng 30,31.
+khi nào gateway nhận được packet xong của node id 1 thì ghi vào cái node1Data , id 2 thì
+ghi cái còn lại, và set cái biến này (newDataAvailable = true;)
+
+- ngưỡng thì lấy từ 4 biến toàn cục ở dòng 35,36,37,38
+
+- cái task lora để ở core 1 như trong code ấy đoạn cuối
+
